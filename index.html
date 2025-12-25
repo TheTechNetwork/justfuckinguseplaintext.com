@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="If your data can’t survive without a proprietary UI, it’s already dead. Just fucking use plaintext." />
+  <meta name="theme-color" content="#0b0b0b" />
+  <title>Just Fucking Use Plaintext</title>
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Just Fucking Use Plaintext" />
+  <meta property="og:description" content="If you can’t open it with a text editor, you’ve already lost." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 64px 20px 96px;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      margin: 0 0 12px;
+      letter-spacing: -0.4px;
+    }
+
+    .lede {
+      font-size: 1.2rem;
+      opacity: 0.86;
+      max-width: 72ch;
+      margin: 0 0 26px;
+    }
+
+    h2 {
+      margin: 44px 0 12px;
+      font-size: 1.5rem;
+    }
+
+    h3 {
+      margin: 26px 0 10px;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    p { margin: 10px 0; }
+    ul { margin: 10px 0 0 20px; }
+    li { margin: 8px 0; }
+
+    .badgebar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 26px;
+    }
+
+    .badge {
+      border: 1px solid rgba(127,127,127,0.4);
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 0.95rem;
+      background: rgba(127,127,127,0.05);
+      white-space: nowrap;
+    }
+
+    .callout {
+      border: 1px solid rgba(127,127,127,0.35);
+      border-radius: 18px;
+      padding: 18px;
+      background: rgba(127,127,127,0.06);
+      margin: 26px 0;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 860px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      border: 1px solid rgba(127,127,127,0.35);
+      border-radius: 16px;
+      padding: 14px;
+      background: rgba(127,127,127,0.04);
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      opacity: 0.9;
+    }
+
+    pre, code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+    }
+
+    pre {
+      border: 1px solid rgba(127,127,127,0.35);
+      border-radius: 16px;
+      padding: 14px;
+      overflow-x: auto;
+      background: rgba(127,127,127,0.06);
+      margin: 12px 0;
+    }
+
+    details {
+      border: 1px solid rgba(127,127,127,0.35);
+      border-radius: 16px;
+      padding: 12px 14px;
+      background: rgba(127,127,127,0.04);
+      margin: 10px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: rgba(127,127,127,0.3);
+      margin: 44px 0;
+    }
+
+    footer {
+      margin-top: 64px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    .fineprint {
+      margin-top: 10px;
+      opacity: 0.82;
+    }
+
+    a { text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .verdict {
+      border: 2px dashed rgba(127,127,127,0.45);
+      border-radius: 18px;
+      padding: 18px;
+      margin: 26px 0;
+      font-weight: 650;
+      font-size: 1.05rem;
+      background: rgba(127,127,127,0.05);
+    }
+  </style>
+</head>
+
+<body>
+<main>
+
+<h1>Just Fucking Use Plaintext.</h1>
+
+<p class="lede">
+  If your data needs a proprietary UI, a license server, and a prayer to open,
+  it’s not “organized.” It’s hostage.
+</p>
+
+<div class="badgebar">
+  <span class="badge">✅ grepable</span>
+  <span class="badge">✅ diffable</span>
+  <span class="badge">✅ future-proof</span>
+  <span class="badge">✅ editor-agnostic</span>
+  <span class="badge">✅ boring (again: good)</span>
+</div>
+
+<div class="callout">
+  <strong>The rule:</strong><br>
+  If a text editor can’t open it, you don’t own it.
+</div>
+
+<h2>What plaintext buys you</h2>
+<ul>
+  <li><strong>Longevity:</strong> your files will still open in 30 years.</li>
+  <li><strong>Interoperability:</strong> every tool speaks text. Even bad ones.</li>
+  <li><strong>Transparency:</strong> you can see what changed without a decoder ring.</li>
+  <li><strong>Control:</strong> no vendor, no format lock-in, no ransom note.</li>
+</ul>
+
+<h2>What you’re probably using instead</h2>
+<div class="grid">
+  <div class="card">
+    <strong>A “smart” document format</strong>
+    <p>
+      It stores invisible state, breaks on export, and needs its own app.
+      The opposite of durable.
+    </p>
+  </div>
+  <div class="card">
+    <strong>A proprietary note-taking app</strong>
+    <p>
+      Free until it isn’t. Search works until it doesn’t.
+      Export exists as a concept.
+    </p>
+  </div>
+  <div class="card">
+    <strong>Binary configs</strong>
+    <p>
+      You can’t diff them. You can’t merge them.
+      You can only fear them.
+    </p>
+  </div>
+  <div class="card">
+    <strong>“Visual” workflows</strong>
+    <p>
+      They look nice in demos and collapse under version control.
+    </p>
+  </div>
+</div>
+
+<hr>
+
+<h2>Plaintext is not primitive</h2>
+<p>
+  Plaintext does not mean “unsophisticated.”
+  It means the sophistication is <em>visible</em>.
+</p>
+
+<ul>
+  <li>Markdown beats rich text.</li>
+  <li>CSV beats mystery spreadsheets.</li>
+  <li>YAML/TOML beats binary configs.</li>
+  <li>Logs you can read beat dashboards you can’t.</li>
+</ul>
+
+<h2>Examples (notice how boring this is)</h2>
+
+<h3>Notes</h3>
+<pre><code># meeting-notes.md
+
+- Decision: ship Friday
+- Risk: database migration
+- Owner: Alex
+
+Follow-up next week.</code></pre>
+
+<h3>Config</h3>
+<pre><code># app.toml
+port = 8080
+log_level = "info"
+max_connections = 100</code></pre>
+
+<h3>Data</h3>
+<pre><code>user_id,email,created_at
+42,user@example.com,2025-01-01
+43,another@example.com,2025-01-02</code></pre>
+
+<h2>Choose your excuse</h2>
+
+<details>
+  <summary>“But it’s not user-friendly.”</summary>
+  <p>
+    Skill issue. Editors exist. GUIs can be built on top of text.
+    You cannot build durability on top of proprietary blobs.
+  </p>
+</details>
+
+<details>
+  <summary>“But we need rich formatting.”</summary>
+  <p>
+    You need headings, lists, links, and emphasis.
+    Markdown solved this before your app existed.
+  </p>
+</details>
+
+<details>
+  <summary>“But we’ll migrate later.”</summary>
+  <p>
+    No you won’t.
+    You’ll discover the export is lossy and call it “technical debt.”
+  </p>
+</details>
+
+<details>
+  <summary>“But this tool is more powerful.”</summary>
+  <p>
+    If the power disappears when the app does, it was never power.
+  </p>
+</details>
+
+<div class="verdict">
+  If your workflow collapses when a single app goes away,
+  your workflow was fake.
+  <br><br>
+  Just fucking use plaintext.
+</div>
+
+<footer>
+  Built to end arguments and preserve your data.
+  <div class="fineprint">
+    Source:
+    <a href="https://github.com/TheTechNetwork/justfuckinguseplaintext.com" target="_blank" rel="noopener">
+      github.com/TheTechNetwork/justfuckinguseplaintext.com
+    </a>
+  </div>
+  <div class="fineprint">
+    Deployed on Cloudflare Pages. One HTML file. Zero build steps.
+  </div>
+  <div class="fineprint">
+    Plaintext has survived every framework, platform, and startup so far.
+    Your app is not special.
+  </div>
+</footer>
+
+</main>
+</body>
+</html>
